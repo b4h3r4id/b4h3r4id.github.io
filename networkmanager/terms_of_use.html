@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Terms of Use – Network Manager: Data usage</title>
+<meta name="description" content="Terms of Use for Network Manager: Data usage, an Android app that shows live network speed and data usage.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #FBFCFE;
+    --text: #0F1B2D;
+    --muted: #52627A;
+    --line: #DCE4F0;
+    --accent: #1B6EE6;
+    --tint: #EAF2FF;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0B1220;
+      --text: #E6EDF8;
+      --muted: #9DB0CC;
+      --line: #223049;
+      --accent: #7DB2FF;
+      --tint: #12233F;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap {
+    max-width: 44rem;
+    margin: 0 auto;
+    padding: clamp(1.25rem, 4vw, 3rem) clamp(1rem, 4vw, 1.5rem) 4rem;
+  }
+  header { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+  .app-icon { width: 64px; height: 64px; border-radius: 15px; flex: none; }
+  h1 { margin: 0; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.15; letter-spacing: -0.01em; }
+  .sub { margin: 0.25rem 0 0; color: var(--muted); }
+  .effective { margin: 0 0 1.5rem; color: var(--muted); font-size: 0.95rem; }
+
+  .short {
+    margin: 0 0 2rem;
+    padding: 1.1rem 1.25rem 1.2rem;
+    background: var(--tint);
+    border-radius: 14px;
+  }
+  .short h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+  .short ul { margin: 0; padding-left: 1.1rem; }
+  .short li { margin: 0.3rem 0; }
+  .short p { margin: 0.75rem 0 0; font-size: 0.92rem; color: var(--muted); }
+
+  nav.toc { margin: 0 0 2.5rem; padding: 1rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  nav.toc h2 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+  nav.toc ol { columns: 14rem 2; column-gap: 2rem; margin: 0; padding-left: 1.4rem; }
+  nav.toc li { margin: 0.2rem 0; break-inside: avoid; }
+
+  section { margin: 2.25rem 0; }
+  section h2 { margin: 0 0 0.5rem; font-size: 1.3rem; line-height: 1.3; scroll-margin-top: 1rem; }
+  p { margin: 0.6rem 0; max-width: 68ch; }
+  ul { max-width: 68ch; padding-left: 1.25rem; }
+  li { margin: 0.3rem 0; }
+  strong { font-weight: 600; }
+
+  a { color: var(--accent); text-underline-offset: 0.15em; }
+  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+
+  footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+  footer p { margin: 0.25rem 0; }
+
+  @media print {
+    :root { --bg: #fff; --text: #000; --muted: #444; --line: #bbb; --accent: #000; --tint: #f2f2f2; }
+    a { text-decoration: underline; }
+    nav.toc { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img class="app-icon" src="data:image/png;base64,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" width="64" height="64" alt="Network Manager app icon">
+    <div>
+      <h1>Terms of Use</h1>
+      <p class="sub">Network Manager: Data usage</p>
+    </div>
+  </header>
+  <p class="effective">Effective November 30, 2026</p>
+
+  <div class="short">
+    <h2>The short version</h2>
+    <ul>
+      <li>The app is free and supported by ads. Premium removes the ads and unlocks extra features.</li>
+      <li>Speed, ping and data numbers are estimates. Don't use them to dispute a bill.</li>
+      <li>Only run ping and speed tests on networks and servers you're allowed to test.</li>
+      <li>You can uninstall the app at any time. Subscriptions are managed in Google Play, not in the app.</li>
+    </ul>
+    <p>This summary is for convenience. The full terms below are the ones that apply.</p>
+  </div>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#agreeing">Agreeing to these terms</a></li>
+      <li><a href="#what-it-does">What the app does</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#licence">Your license and what you agree not to do</a></li>
+      <li><a href="#ads">Ads and the free version</a></li>
+      <li><a href="#premium">Premium subscriptions</a></li>
+      <li><a href="#estimates">Numbers are estimates</a></li>
+      <li><a href="#third-parties">Third-party services</a></li>
+      <li><a href="#changes-app">Changes and availability</a></li>
+      <li><a href="#warranty">Disclaimer of warranties</a></li>
+      <li><a href="#liability">Limits on our liability</a></li>
+      <li><a href="#ending">Ending your use</a></li>
+      <li><a href="#changes-terms">Changes to these terms</a></li>
+      <li><a href="#law">Governing law</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
+
+  <section id="agreeing">
+    <h2>1. Agreeing to these terms</h2>
+    <p>By installing or using Network Manager: Data usage (the “app”), you agree to these Terms of Use and to our <a href="privacy_policy.html">Privacy Policy</a>. If you don't agree, don't use the app and uninstall it.</p>
+    <p>If you're under the age of majority where you live, use the app only with the permission of a parent or guardian.</p>
+  </section>
+
+  <section id="what-it-does">
+    <h2>2. What the app does</h2>
+    <p>Network Manager shows your current download and upload speed in a notification and, optionally, in a floating indicator over other apps. It reports how much mobile and Wi-Fi data your device and individual apps have used, based on Android's usage statistics. It also includes a ping tool, a speed test and a network information card.</p>
+    <p>The dashboard shows a live latency reading by sending small test packets to Google Public DNS (8.8.8.8). The speed test sends and receives test data using Cloudflare's public speed-test service (speed.cloudflare.com). The app may also read a public file hosted on GitHub to find out about updates and the changelog.</p>
+  </section>
+
+  <section id="permissions">
+    <h2>3. Permissions</h2>
+    <p>Some features need Android permissions. You grant them yourself and can withdraw them in Android settings at any time:</p>
+    <ul>
+      <li><strong>Usage access</strong>, to show data usage per app and per day.</li>
+      <li><strong>Notifications</strong>, to show the speed indicator (Android 13 and later).</li>
+      <li><strong>Display over other apps</strong>, for the floating indicator.</li>
+      <li><strong>Battery optimization exemption</strong> (optional), to keep the indicator running in the background.</li>
+    </ul>
+    <p>You can also turn the indicator and “Start on boot” on or off in the app's Settings. Without a permission, the matching feature won't work. The Privacy Policy explains how information is handled.</p>
+  </section>
+
+  <section id="licence">
+    <h2>4. Your license and what you agree not to do</h2>
+    <p>We give you a personal, non-exclusive, non-transferable, revocable license to use the app on devices you own or control, for your own use. You agree not to:</p>
+    <ul>
+      <li>copy, modify, sell, rent or redistribute the app;</li>
+      <li>reverse engineer, decompile or tamper with the app, except where the law allows it despite this restriction;</li>
+      <li>bypass or interfere with ads, Premium checks, purchase verification or any other protection in the app;</li>
+      <li>use the ping tool or speed test to attack, overload or probe any network, device or server that you don't own or aren't authorized to test;</li>
+      <li>use the app in a way that breaks the law or the rights of others.</li>
+    </ul>
+  </section>
+
+  <section id="ads">
+    <h2>5. Ads and the free version</h2>
+    <p>The free version shows ads served by Google AdMob. Where the law requires it, the app asks for your consent before showing personalized ads. You can also manage ad personalization in your Android or Google account settings.</p>
+    <p>You can remove ads for 24 hours by watching a short series of rewarded ads. The app shows how many ads are needed. We may change or end this reward at any time.</p>
+  </section>
+
+  <section id="premium">
+    <h2>6. Premium subscriptions</h2>
+    <p>Premium is an optional subscription that removes ads and unlocks extra features, such as the floating indicator. Subscriptions are sold and billed by Google Play. The price and billing period are shown before you buy, and a subscription renews automatically until you cancel it.</p>
+    <p>To cancel, open Google Play, go to Payments &amp; subscriptions, and choose Subscriptions. Cancel before the renewal date to avoid the next charge. Uninstalling the app doesn't cancel a subscription. Refunds are handled by Google Play under its own refund policy, and we don't receive your payment details.</p>
+    <p>Premium features may change over time, and access depends on your subscription being active.</p>
+  </section>
+
+  <section id="estimates">
+    <h2>7. Numbers are estimates</h2>
+    <p>Speeds, latency and data totals come from your device and from test servers, so they are estimates. They can differ from your internet provider's or carrier's records and from other apps. Don't use them as evidence in a billing dispute, or for decisions where an error could cause harm.</p>
+    <p>A speed test uses real data. It can transfer tens of megabytes, which may count against your mobile plan.</p>
+  </section>
+
+  <section id="third-parties">
+    <h2>8. Third-party services</h2>
+    <p>The app relies on services we don't control: Google Play (distribution and billing), Google AdMob and Google's consent tools (ads), Cloudflare (speed test) and GitHub (update information). Their own terms and privacy policies apply to your use of them, and we aren't responsible for their content or availability.</p>
+  </section>
+
+  <section id="changes-app">
+    <h2>9. Changes and availability</h2>
+    <p>We may update, change, suspend or discontinue the app or any feature at any time, and we may release updates that you need to install to keep using the app. We don't promise that the app will always be available or free of errors.</p>
+    <p>Some phones restrict background apps to save battery, which can stop the indicator from running. The app's Settings screen explains how to reduce this.</p>
+  </section>
+
+  <section id="warranty">
+    <h2>10. Disclaimer of warranties</h2>
+    <p>To the fullest extent the law allows, the app is provided “as is” and “as available”, without warranties of any kind, whether express or implied, including warranties of accuracy, fitness for a particular purpose and non-infringement.</p>
+  </section>
+
+  <section id="liability">
+    <h2>11. Limits on our liability</h2>
+    <p>To the fullest extent the law allows, the developer isn't liable for indirect, incidental, special or consequential damages, or for lost data, lost profits or charges from your carrier or provider, that arise from using or being unable to use the app.</p>
+    <p>Our total liability for any claim relating to the app is limited to the amount you paid for it in the 12 months before the claim. Nothing in these terms limits any right or liability that the law doesn't allow to be limited, including your mandatory consumer rights.</p>
+  </section>
+
+  <section id="ending">
+    <h2>12. Ending your use</h2>
+    <p>You can stop using the app at any time by uninstalling it. We may suspend or end your access if you break these terms. Sections that by their nature should continue afterwards, such as the disclaimers and the limits on liability, will continue.</p>
+  </section>
+
+  <section id="changes-terms">
+    <h2>13. Changes to these terms</h2>
+    <p>We may update these terms from time to time. When we do, we'll change the effective date at the top of this page and mention significant changes in the app's changelog or Google Play listing. If you keep using the app after a change takes effect, you accept the updated terms.</p>
+  </section>
+
+  <section id="law">
+    <h2>14. Governing law</h2>
+    <p>These terms are governed by the laws of the country where the developer lives, without regard to its conflict-of-law rules. This doesn't remove any protection you have under the mandatory laws of the country where you live.</p>
+  </section>
+
+  <section id="contact">
+    <h2>15. Contact</h2>
+    <p>Questions about these terms? Email <a href="mailto:bdprotech@gmail.com">bdprotech@gmail.com</a>, or use the developer contact details on the app's Google Play page.</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Network Manager. Read the <a href="privacy_policy.html">Privacy Policy</a>.</p>
+  </footer>
+
+</div>
+</body>
+</html>
