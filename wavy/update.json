@@ -1,15 +1,15 @@
 {
   "versionCode": 13,
   "versionName": "1.1",
-  "releaseDate": "2026-11-01",
-  "minVersionCode": 12,
-  "enforceAfter": "2026-11-27",
+  "releaseDate": "2026-12-01",
+  "minVersionCode": 13,
+  "enforceAfter": "2026-12-27",
   "lyricsOnline": true,
   "changelog": [
     
 {
   "version": "1.1",
-  "date": "2026-11-29",
+  "date": "2026-12-01",
   "sections": [
     {
       "heading": "New",
