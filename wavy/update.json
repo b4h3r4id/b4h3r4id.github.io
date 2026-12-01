@@ -1,11 +1,34 @@
 {
-  "versionCode": 11,
-  "versionName": "1.0",
+  "versionCode": 13,
+  "versionName": "1.1",
   "releaseDate": "2026-11-27",
-  "minVersionCode": 11,
+  "minVersionCode": 13,
   "enforceAfter": "2026-11-27",
   "lyricsOnline": true,
   "changelog": [
+    
+{
+  "version": "1.1",
+  "date": "2026-11-29",
+  "sections": [
+    {
+      "heading": "New",
+      "items": [
+        "New Settings > Check for updates: find out whether a newer version of Wavy is available.",
+        "New Settings > Rate Wavy: open Wavy on Google Play. After you listen to your first song, Google's in-app review sheet can appear once, letting you rate the app without leaving it.",
+        "New Turkish language: choose Türkçe in Settings > Language."
+      ]
+    },
+    {
+      "heading": "Fixed",
+      "items": [
+        "Voice assistants and other apps can now pause and resume Wavy correctly.",
+        "The PRO label no longer covers the Equalizer and Sleep Timer icons. It now sits in the top-right corner of each button.",
+        "The limited-time Wavy Pro lifetime discount now displays correctly in the plan list, with the original price crossed out, the discount end date and the discounted price."
+      ]
+    }
+  ]
+},
     {
       "version": "1.0",
       "date": "2026-11-22",
