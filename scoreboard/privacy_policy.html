@@ -8,74 +8,147 @@
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; padding: 20px; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; background-color: #f9f9f9; }
         h1 { color: #26A69A; text-align: center; }
         h2 { color: #37474F; margin-top: 30px; border-bottom: 2px solid #26A69A; padding-bottom: 5px; }
+        h3 { color: #37474F; margin-top: 20px; margin-bottom: 8px; }
         p { margin-bottom: 15px; }
         ul { margin-bottom: 15px; }
         li { margin-bottom: 5px; }
         a { color: #26A69A; text-decoration: none; font-weight: bold; }
+        .summary { background: #E0F2F1; border-left: 4px solid #26A69A; padding: 12px 16px; border-radius: 4px; }
+        .summary ul { margin-bottom: 0; }
         .footer { margin-top: 50px; font-size: 0.9em; color: #777; text-align: center; border-top: 1px solid #ddd; padding-top: 20px; }
     </style>
 </head>
 <body>
 
     <h1>Privacy Policy</h1>
-    <p><strong>Last updated:</strong> November 6, 2026</p>
+    <p><strong>Last updated:</strong> December 15, 2026</p>
 
-    <p>This Privacy Policy applies to the <strong>ScoreBoard</strong> app (package name <em>com.bd.protech.scoreboard</em>, hereby referred to as “Application”) created by <strong>BD Protech</strong> (“we”, “us”, the “Developer”). The Application is an ad-supported service with an optional one-time in-app purchase that removes ads. This service is intended for use “AS IS”.</p>
+    <p>This Privacy Policy applies to the <strong>ScoreBoard</strong> app (package name <em>com.bd.protech.scoreboard</em>, hereby referred to as “Application”) created by <strong>BD Protech</strong> (“we”, “us”, the “Developer”). The Application is an ad-supported service with an optional <strong>Premium</strong> upgrade, available as a one-time “Lifetime” purchase or as a monthly subscription. This service is intended for use “AS IS”.</p>
+
+    <div class="summary">
+        <p><strong>In short:</strong></p>
+        <ul>
+            <li>There are no user accounts to create. We never ask for your name, email, phone number, contacts, photos, microphone or location.</li>
+            <li>Your scores, settings and game history stay on your device.</li>
+            <li>Ads are provided by Google AdMob. In the EEA, the UK and Switzerland (and where required in US states) you are asked for consent first, and you can change your choice at any time.</li>
+            <li>Only if you use <strong>Live score</strong> sharing are team names and scores uploaded, and only for as long as you share.</li>
+            <li>Payments are handled entirely by Google Play.</li>
+        </ul>
+    </div>
 
     <h2>1. Information We Collect</h2>
-    <p><strong>We (the Developer) do not collect, store, or share any of your personal information.</strong> The Application has no user accounts, and we do not ask for your name, email, phone number, contacts, photos, or location. We do not operate servers for the Application, and we do not use analytics or crash-reporting tools.</p>
-    <p>However, the third-party services used by the Application (described in sections 3 and 4) may process certain device information. That data is collected by those companies, not by the Developer.</p>
+    <p><strong>The Application has no user accounts, and we do not collect your name, email address, phone number, contacts, photos, microphone recordings or location.</strong> We do not use analytics or crash-reporting tools, and we do not sell your information.</p>
+    <p>The Application processes data in the following ways, each explained in detail below:</p>
+    <ul>
+        <li><strong>On your device only:</strong> settings, current game, game history and Premium status (section 2).</li>
+        <li><strong>Google AdMob and the Google consent tool:</strong> device and advertising data used to show ads (section 3).</li>
+        <li><strong>Live score sharing (Firebase):</strong> team names, colors, scores and rounds of a game you choose to share, together with a random anonymous ID (section 4).</li>
+        <li><strong>Firebase Remote Config:</strong> a random app-installation ID used to check whether Live score is turned on (section 5).</li>
+        <li><strong>Google Play:</strong> purchases, subscriptions and app updates (section 6).</li>
+    </ul>
 
     <h2>2. Data Stored on Your Device</h2>
-    <p>The Application saves the following only on your device: team names, scores and rounds, game rules (such as win limit, points per tap, round limit and round timer), board layout, sound, vibration and confetti switches, theme and color choices, and whether you have purchased “Remove Ads”. We do not receive this data. It is deleted when you clear the Application’s data or uninstall it.</p>
+    <p>The Application saves the following only on your device:</p>
+    <ul>
+        <li>team names and emojis, team colors, scores and rounds of the current game;</li>
+        <li>game rules and modes (such as win limit, points per tap, round limit, round timer and number of players), board layout and theme, language, sound, vibration, voice announcer, keep-screen-on and confetti switches;</li>
+        <li><strong>game history:</strong> up to the last 100 finished games, including team names, colors, final scores, rounds and the time of each score change (used for the History, charts and statistics screens);</li>
+        <li>your Premium status (Lifetime or Monthly) and your ad-consent choices (stored by the Google consent tool).</li>
+    </ul>
+    <p>We do not receive this data. You can delete individual games in History; all of this data is deleted when you clear the Application’s data or uninstall it.</p>
+    <p><strong>Home-screen widget:</strong> the optional ScoreBoard widget shows the current game’s scores using the data above. It does not send anything over the internet.</p>
+    <p><strong>Sharing and exports:</strong> when you tap Share in History, the Application creates a text, image (PNG), PDF or spreadsheet (CSV) file of the game on your device and hands it to the app you choose (for example a messaging app). What happens to it afterwards is governed by that app. We do not receive these files.</p>
     <p>If Android backup is turned on for your device, the system may include this data in your Google backup. That backup is managed by Google and Android, not by the Developer.</p>
 
-    <h2>3. Advertising (Google AdMob)</h2>
-    <p>The Application uses <strong>Google AdMob</strong> to display banner and interstitial ads. AdMob may use your device’s <strong>Advertising ID</strong> (AAID), IP address, device and operating system information, and ad interaction data to deliver and measure ads, prevent fraud, and show personalized or non-personalized advertisements. This data is collected and processed by Google, not by the Developer.</p>
-    <p>You can reset your Advertising ID or opt out of ad personalization in your device settings (usually under Settings &rarr; Google &rarr; Ads, or Settings &rarr; Privacy &rarr; Ads). If you purchase “Remove Ads”, the Application stops requesting and showing ads.</p>
+    <h2>3. Advertising (Google AdMob) and Your Consent</h2>
+    <p>The Application uses <strong>Google AdMob</strong> to display banner, native and full-screen (interstitial) ads. AdMob may use your device’s <strong>Advertising ID</strong> (AAID), IP address, device and operating system information, and ad interaction data to deliver and measure ads, prevent fraud, and show personalized or non-personalized advertisements. This data is collected and processed by Google, not by the Developer.</p>
+    <h3>Consent (GDPR and US state privacy laws)</h3>
+    <p>The Application uses Google’s <strong>User Messaging Platform</strong> (UMP), a consent management tool certified under the IAB Transparency &amp; Consent Framework. If you are in the European Economic Area, the United Kingdom or Switzerland, a consent form is shown when you first open the Application, and <strong>no ad request is sent until you have made a choice</strong>. You can accept, refuse, or choose which purposes and ad partners you allow. Where US state privacy laws apply, a notice lets you opt out of the sale or sharing of personal information for targeted advertising.</p>
+    <p>You can change or withdraw your choice at any time in the Application under <strong>Settings &rarr; Privacy choices (ads)</strong> (this option appears in regions where consent is required). If you do not consent to personalized ads, Google may still show non-personalized or limited ads, which use data only for purposes such as frequency capping, fraud prevention and aggregated reporting.</p>
+    <p>You can also reset your Advertising ID or opt out of ad personalization in your device settings (usually under Settings &rarr; Google &rarr; Ads, or Settings &rarr; Privacy &rarr; Ads). With an active <strong>Premium</strong> plan, the Application stops requesting and showing ads.</p>
     <p>For more information, please check the privacy policies of the third-party service providers used by the app:</p>
     <ul>
-        <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
-        <li><a href="https://support.google.com/admob/answer/6128543?hl=az" target="_blank">AdMob (Google Advertising)</a></li>
+        <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Privacy Policy (Google Play Services)</a></li>
+        <li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">AdMob (Google Advertising)</a></li>
         <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank">How Google uses data when you use partner apps</a></li>
     </ul>
 
-    <h2>4. In-App Purchase and Other Services</h2>
+    <h2>4. Live Score Sharing (Firebase)</h2>
+    <p><strong>Live score</strong> (beta) is an optional feature that lets other people follow your game on their phone. Sharing a game requires Premium; watching is free. Nothing is uploaded unless you tap “Start live sharing”.</p>
+    <h3>When you share a game</h3>
     <ul>
-        <li><strong>Google Play Billing (“Remove Ads”):</strong> Payments are handled entirely by Google Play. We never receive your payment card details. The Application only asks Google Play whether you own the purchase (for example after reinstalling) and keeps a local “ads removed” status on your device. Refunds and purchase issues are handled under Google Play’s policies.</li>
-        <li><strong>GitHub (update check):</strong> When the Application starts, it downloads a small text file containing the latest version number from GitHub (raw.githubusercontent.com) to tell you if an update is available. The Application sends no personal information in this request, but, as with any web request, GitHub receives your IP address and standard request data. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank">GitHub Privacy Statement</a>.</li>
+        <li>The Application signs in to <strong>Firebase Authentication</strong> anonymously. This creates a random user ID that is not linked to your name, email, Google account or phone number. It is used only so that nobody else can change your shared game.</li>
+        <li>A random 6-character game code is created, and the following data is saved in <strong>Firebase Realtime Database</strong> while you share: the game code, team names (with emojis), team colors, scores, rounds, the time of the last update, and the anonymous user ID.</li>
+        <li><strong>Anyone who has the game code can see these team names and scores.</strong> Please do not put information in team names that you do not want others to see, or personal information about other people without their permission.</li>
+        <li>When you tap <strong>Stop</strong>, the shared game is deleted from the database. If sharing ends in another way (for example if the Application is closed, the device goes offline, or the feature is switched off), the game may remain in the database until it is removed. We may delete inactive games at any time, and you can ask us to delete a game by emailing us its code.</li>
+    </ul>
+    <h3>When you watch a game</h3>
+    <p>The Application reads the game with the code you typed from Firebase Realtime Database. Nothing about you is saved in the database.</p>
+    <h3>Where the data is stored</h3>
+    <p>Firebase is a service of Google, which acts as our data processor. The Live score database is hosted in Google Cloud’s <strong>europe-west1 (Belgium)</strong> region. As with any internet request, Google also receives your IP address and standard technical data when the Application connects to Firebase. Data is encrypted in transit. See <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy and Security in Firebase</a>.</p>
+
+    <h2>5. Firebase Remote Config</h2>
+    <p>When the Application starts, it uses <strong>Firebase Remote Config</strong> to check whether the Live score feature is currently turned on, so that we can switch the feature off for everyone if there is a problem. For this, Firebase uses a random <strong>Firebase installation ID</strong> that identifies the app installation (not you) and standard technical data such as the app version. Remote Config is not used for advertising or analytics. See <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy and Security in Firebase</a>.</p>
+
+    <h2>6. Purchases, Subscriptions and Other Services</h2>
+    <ul>
+        <li><strong>Google Play Billing (Premium):</strong> Premium is offered as a one-time <strong>Lifetime</strong> purchase (the same product as the earlier “Remove Ads” purchase) and as an auto-renewing <strong>Monthly</strong> subscription. Payments are handled entirely by Google Play, and we never receive your payment card details or your Google account’s name or email. The Application asks Google Play which purchases or subscriptions you own (for example after reinstalling) and keeps a local Premium status on your device. Prices, discounts and offers are loaded from Google Play. You can manage or cancel a subscription in Google Play &rarr; Payments &amp; subscriptions &rarr; Subscriptions, or from the Premium screen in the Application. Refunds and purchase issues are handled under Google Play’s policies.</li>
+        <li><strong>Google Play In-App Updates:</strong> the Application asks Google Play whether a newer version is available and, if so, offers to update. This check is performed by Google Play; we do not receive any data from it. (The earlier GitHub update check has been removed.)</li>
+        <li><strong>Voice score announcer:</strong> if you turn it on, team names and scores are read aloud using the text-to-speech engine installed on your device (Android TextToSpeech). We do not receive this text. Most engines work on the device; if the engine you have chosen uses online voices, its provider’s privacy policy applies.</li>
+        <li><strong>External links:</strong> links such as “Rate app”, our other apps, this Privacy Policy and the Terms of Use open in Google Play or your browser, which apply their own privacy policies.</li>
         <li><strong>This web page:</strong> The “Live Statistics” chart at the bottom of this page is provided by chrome-stats.com and is loaded only when you visit this page, not inside the Application.</li>
     </ul>
 
-    <h2>5. App Permissions</h2>
+    <h2>7. App Permissions</h2>
     <p>The Application requires minimal permissions to function:</p>
     <ul>
-        <li><strong>Internet Access</strong> (INTERNET): Required to load ads (AdMob), verify your purchase with Google Play, check for updates, and open external links (e.g., Privacy Policy, Rate App).</li>
-        <li><strong>Advertising ID</strong> (AD_ID): Allows AdMob to use the Advertising ID for ad delivery and measurement.</li>
-        <li><strong>Google Play Billing</strong> (BILLING): Used to process and restore the “Remove Ads” purchase.</li>
+        <li><strong>Internet Access</strong> (INTERNET) and <strong>Network State</strong> (ACCESS_NETWORK_STATE): Required to load ads (AdMob), show the consent form, verify purchases with Google Play, check for updates, use Live score sharing and Remote Config, and open external links.</li>
+        <li><strong>Advertising ID</strong> (AD_ID): Allows AdMob to use the Advertising ID for ad delivery and measurement, according to your consent choices.</li>
+        <li><strong>Google Play Billing</strong> (BILLING): Used to buy, restore and check Premium purchases and subscriptions.</li>
         <li><strong>Vibration</strong> (VIBRATE): Used for haptic feedback when scores change and when the timer ends.</li>
     </ul>
+    <p>Google’s libraries may add other normal, non-sensitive permissions that Android grants automatically (for example to keep ads and background tasks working correctly). The Application also declares that it looks for installed text-to-speech engines, which is needed for the voice announcer on Android 11 and later.</p>
     <p>No sensitive permissions (Camera, Microphone, Storage, Contacts, Phone, Location) are requested.</p>
 
-    <h2>6. Data Sharing, Retention and Deletion</h2>
-    <p>We do not sell or share personal information, because we do not collect it. The only parties that receive device data through the Application are the third-party services listed above. Since we hold no personal data about you, there is nothing for us to retain or delete on our side. To remove all data stored on your device, clear the Application’s data or uninstall it.</p>
-
-    <h2>7. Your Choices and Rights</h2>
+    <h2>8. Legal Bases for Processing (EEA, UK and Switzerland)</h2>
     <ul>
-        <li>Reset or delete your Advertising ID, or turn off ad personalization, in your device settings.</li>
-        <li>Remove ads permanently with the “Remove Ads” purchase.</li>
-        <li>Clear the Application’s data or uninstall it at any time.</li>
+        <li><strong>Consent</strong> for storing and reading information on your device for advertising and for personalized ads (collected through the consent form; you can withdraw it at any time in Settings &rarr; Privacy choices (ads)).</li>
+        <li><strong>Performance of a contract</strong> for providing Premium purchases and subscriptions, and the Live score feature when you choose to use it.</li>
+        <li><strong>Legitimate interests</strong> for keeping the Application secure and working (for example anonymous sign-in to protect shared games, Remote Config, fraud prevention and limited, non-personalized ads), where these interests are not overridden by your rights.</li>
     </ul>
-    <p>Depending on where you live (for example in the European Economic Area, the United Kingdom, or California), you may have the right to access, correct, delete, or object to the processing of your personal data. Because we do not hold personal data about you, such requests generally concern Google or GitHub, and you can use their privacy controls. You are also welcome to contact us and we will help you with any request.</p>
 
-    <h2>8. Children’s Privacy</h2>
+    <h2>9. Data Sharing, Transfers, Retention and Deletion</h2>
+    <p>We do not sell personal information. The only parties that receive data through the Application are Google (AdMob, the consent tool, Google Play and Firebase) as described above and, when you share a game, the people who have its code. Google may process data in countries outside your own, including the United States, using safeguards such as the EU Standard Contractual Clauses.</p>
+    <ul>
+        <li><strong>On your device:</strong> kept until you delete it, clear the Application’s data or uninstall the Application.</li>
+        <li><strong>Live score games:</strong> deleted when you tap Stop; otherwise removed as described in section 4.</li>
+        <li><strong>Anonymous Firebase ID and installation ID:</strong> kept by Firebase according to its retention policies; they are not linked to your identity.</li>
+        <li><strong>Ads and Google Play data:</strong> kept by Google according to Google’s policies.</li>
+    </ul>
+    <p>To remove all data stored on your device, clear the Application’s data or uninstall it. To ask us to delete a shared Live score game, email us its game code.</p>
+
+    <h2>10. Your Choices and Rights</h2>
+    <ul>
+        <li>Change or withdraw your ad consent in Settings &rarr; Privacy choices (ads).</li>
+        <li>Reset or delete your Advertising ID, or turn off ad personalization, in your device settings.</li>
+        <li>Remove ads with a Premium plan.</li>
+        <li>Do not use Live score sharing, or tap Stop to delete a shared game.</li>
+        <li>Turn off the voice announcer at any time in Settings.</li>
+        <li>Delete games from History, clear the Application’s data or uninstall it at any time.</li>
+    </ul>
+    <p>Depending on where you live (for example in the European Economic Area, the United Kingdom, or California), you may have the right to access, correct, delete, restrict, or object to the processing of your personal data, to data portability, and to withdraw consent. Because we hold very little data and none of it is linked to your identity, many requests concern Google, and you can use Google’s privacy controls. You are also welcome to contact us and we will help you with any request. You also have the right to lodge a complaint with your local data protection authority.</p>
+
+    <h2>11. Security</h2>
+    <p>Connections to Google and Firebase are encrypted. Database rules allow a shared game to be changed only by the device that started it, and all other parts of the database are closed. No method of transmission over the internet is 100% secure, but we take reasonable measures to protect the data the Application handles.</p>
+
+    <h2>12. Children’s Privacy</h2>
     <p>This Application is not directed at children under the age of 13 and does not knowingly collect personally identifiable information from them. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact us so that we will be able to do necessary actions.</p>
 
-    <h2>9. Changes to This Privacy Policy</h2>
+    <h2>13. Changes to This Privacy Policy</h2>
     <p>We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. These changes are effective immediately after they are posted on this page, and the “Last updated” date above will change accordingly.</p>
 
-    <h2>10. Contact Us</h2>
-    <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:</p>
+    <h2>14. Contact Us</h2>
+    <p>If you have any questions or suggestions about our Privacy Policy, or want to make a privacy request, do not hesitate to contact us at:</p>
     <p>📧 <strong>Email:</strong> bd.protech.corp@gmail.com</p>
     <p>The developer’s contact details required under EU consumer law (trader information) are also shown on the Application’s Google Play page.</p>
     <div style="text-align: center;">
