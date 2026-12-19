@@ -18,10 +18,10 @@
 <body>
 
 <h1>Wavy — Privacy Policy</h1>
-<p class="muted">Last updated: 25 November 2026 · App: Wavy (<code>com.bd.protech.wavy</code>)</p>
+<p class="muted">Last updated: 20 December 2026 · App: Wavy (<code>com.bd.protech.wavy</code>)</p>
 
 <p>Wavy is an offline-first music player for Android. It plays the audio files that are already on your
-device. It has no user accounts and no analytics or crash-reporting services of its own. The free version shows
+device. It has no user accounts and no crash-reporting service. It uses Google Analytics for Firebase to count, anonymously, how the app is used (see section 2 d). The free version shows
 advertising served by Google AdMob; Wavy Pro removes it. This page explains the small number of cases where the app
 uses the network (including advertising), and what stays on your device.</p>
 
@@ -46,10 +46,9 @@ uses the network (including advertising), and what stays on your device.</p>
 </ul>
 
 <h2>2. When the app uses the network</h2>
-<p><b>a) Update check.</b> The app can check whether a newer version is available by downloading a small public
-file (<code>update.json</code>) hosted on GitHub. Like any web request, GitHub receives your IP address and standard
-request information. No information about you or your music is sent. The same file can also contain a switch that
-turns the online lyrics search (see b) off for all users.</p>
+<p><b>a) Update check.</b> The app asks Google Play on your device whether a newer version of Wavy is available
+(Google Play In-App Updates). This check is handled by the Google Play Store app under Google&rsquo;s terms; Wavy does
+not send any information about you or your music for it.</p>
 
 <p><b>b) Online lyrics search (optional).</b> Only if you allow it and then press <i>Search</i> on the lyrics screen,
 the app sends the <b>song title and artist name</b> of the current song to <b>LRCLIB</b> (<code>lrclib.net</code>),
@@ -66,6 +65,25 @@ Settings, Library Management), the app sends the <b>artist names</b> from your l
 (<code>api.deezer.com</code>) over HTTPS to find a picture for each artist, and saves the pictures on your device.
 Deezer's server also receives your IP address. Nothing else is sent. If you decline, nothing is sent and the Artists
 tab shows a generic icon. Pictures are provided by Deezer and belong to their rights holders; the app only displays them.</p>
+
+<p><b>d) Usage statistics (Google Analytics for Firebase).</b> To understand which features are used and to
+improve the app, Wavy uses Google Analytics for Firebase. It automatically collects standard information such as an
+app instance identifier, your device model, Android and app version, language, approximate country (from your IP
+address), app opens, session length, app updates, Wavy Pro purchases made through Google Play and, in the free
+version, ad impressions. Wavy also sends a few anonymous usage events, such as &ldquo;a song started&rdquo;,
+&ldquo;playback speed changed&rdquo;, &ldquo;sleep timer started&rdquo;, &ldquo;lyrics opened&rdquo;,
+&ldquo;equalizer opened&rdquo; and &ldquo;Wavy Pro screen opened&rdquo;, and whether you use the free version or Wavy
+Pro. <b>Song titles, artists, file names, folders, playlists, lyrics and your listening history are never sent.</b>
+The data is sent over encrypted connections and processed by Google under its own terms (see
+<a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>); we only see aggregated
+reports. Analytics data is kept by Google for the retention period set in Google Analytics (by default 2 months for
+detailed data). You can reset the identifiers used for advertising and analytics in your device&rsquo;s Android
+settings.</p>
+
+<p><b>e) Chromecast (optional).</b> If you cast music to a Chromecast or Google Cast device, the app streams the
+selected song to that device over your local network, together with its title, artist and cover art so the device
+can show them. Google Cast services on your phone and on the Cast device handle the connection under Google&rsquo;s
+terms. Nothing is uploaded to us.</p>
 
 <h2>3. Advertising (free version only)</h2>
 <p>The free version of Wavy shows a small amount of advertising served by <b>Google AdMob</b> (the Google Mobile Ads
@@ -111,10 +129,11 @@ requests, and we only receive aggregated ad reports from AdMob, not data about y
 
 <h2>5. Data sharing, retention and children</h2>
 <p>We do not sell your personal data, and we do not operate a server that receives your data. The only third parties
-that receive data from the app are the services described in sections 2 and 3: GitHub (update check), LRCLIB and
-Deezer (only if you allow them) and, in the free version, Google AdMob (advertising). Data described in section 1
+that receive data from the app are the services described in sections 2 and 3: LRCLIB and Deezer (only if you allow them), Google
+Analytics for Firebase (anonymous usage statistics), Google Cast (only if you cast) and, in the free version, Google
+AdMob (advertising). Data described in section 1
 remains on your device until you delete it or uninstall the app; data collected by the ad SDK is held by Google under
-its own policy. The app is not directed to children under 13 and does not knowingly collect personal information from
+its own policy; analytics data is kept by Google as described in section 2 d. The app is not directed to children under 13 and does not knowingly collect personal information from
 children; ad requests are not set up for child-directed treatment.</p>
 
 <h2>6. Your choices, reports and contact</h2>
@@ -129,7 +148,7 @@ Reporting from the app does not by itself send a complaint to LRCLIB.</p>
 
 <p><b>Rights holders.</b> If you own rights in lyrics that can be found through the app, please write to the address
 below with the song, the artist and, if you have it, the LRCLIB record number shown in the report email. We will
-review it promptly and, where appropriate, stop offering the online lyrics search to all users.</p>
+review it promptly and, where appropriate, remove or turn off the online lyrics search in an app update.</p>
 
 <p>For any privacy question or request, contact:
 <a href="mailto:bd.protech.corp@gmail.com"><b>bd.protech.corp@gmail.com</b></a></p>
