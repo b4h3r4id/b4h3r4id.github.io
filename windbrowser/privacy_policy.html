@@ -68,7 +68,7 @@
 
 <div class="container">
     <h1>Privacy Policy</h1>
-    <p class="update-date">Last Updated: December 10, 2026</p>
+    <p class="update-date">Last Updated: December 23, 2026</p>
 
     <p><strong>Bd ProTech</strong> operates the <strong>Wind Browser</strong> mobile application ("Wind Browser" or "the App"). This Privacy Policy explains what information is handled when you use the App, how it is used, and what choices are available to you.</p>
 
@@ -80,14 +80,29 @@
 
         <li><strong>Downloads, Saved Pages and PDFs:</strong> Files you download, pages you save for offline reading, and PDF files you open are stored and processed locally on your device. Bd ProTech does not receive these files through the App.</li>
 
-        <li><strong>Search Queries:</strong> Search queries are sent to the search engine you select, such as Google, to provide search results and suggestions. The selected search provider processes this information under its own privacy policy.</li>
+        <li><strong>Search Queries:</strong> Your searches are sent to the search engine you select (Google, Bing, DuckDuckGo, Yahoo, or Yandex) to provide search results. Outside Private mode, the text you type in the address bar is also sent to that search engine to provide suggestions while you type. Full web addresses (starting with http:// or https://) and addresses of devices in your local network are not sent for suggestions. You can turn suggestions off in <strong>Settings &rarr; Privacy &rarr; Search suggestions</strong>. The selected search provider processes this information under its own privacy policy.</li>
 
         <li><strong>Voice Search:</strong> Voice search is activated when you tap the microphone button. Audio is processed by the speech recognition service available on your device. Depending on that service and its settings, audio may be transmitted to the service provider for recognition. Wind Browser does not independently record or store voice recordings.</li>
+
+        <li><strong>Private Mode:</strong> Pages you open in private tabs are not added to your history, your searches are not saved, and the text you type is not sent to any search engine for suggestions. On devices whose Android System WebView supports separate profiles, cookies and site data from private tabs are kept apart from your normal tabs and are deleted after you close the last private tab. On older WebView versions, private tabs share cookies with normal tabs. Files you download, pages you save, and bookmarks or shortcuts you add in Private mode remain on your device. Private mode does not hide your activity from the websites you visit, your network, or your internet provider.</li>
+
+        <li><strong>Copied Links:</strong> When you open the address bar, the App can offer to open a link you have copied. This check takes place on your device, and the clipboard is not sent to Bd ProTech. On Android 12 and later, the copied text is read only when you tap the offered link.</li>
+
+        <li><strong>Uploading Files to Websites:</strong> When a website asks for a file, you choose it yourself in Android's file picker, or you take a photo or video with your camera app. Only what you choose is given to that website. A photo or video taken this way is kept temporarily in the App's cache on your device.</li>
+
+        <li><strong>Reader Mode:</strong> The article is prepared on your device. The page is not sent to Bd ProTech or to any other service for this purpose.</li>
+
+        <li><strong>Signing In to a Server:</strong> When a website or a device, such as a router, asks for a username and password in a separate window, what you type is sent only to that website or device. The App does not save it.</li>
+
+        <li><strong>Device Backup:</strong> If backup is turned on in your Android settings, Android may include the App's settings, bookmarks, shortcuts, list of open tabs, list of downloads, pages saved for offline reading, and wallpaper pictures you selected in the backup kept in your own Google account. Browsing history, search history, cookies, and website data are not included in that backup. Bd ProTech does not have access to it.</li>
 
         <li><strong>Deleting Local Data:</strong> You can delete supported browsing data through the App's Settings. Clearing the App's storage or uninstalling the App may also remove locally stored App data. Files saved separately to your device may need to be deleted manually.</li>
     </ul>
 
     <p>Third-party websites, search providers, and services you choose to use may independently collect information about your activity under their own privacy policies. Bd ProTech does not control their data practices.</p>
+
+    <h3>Earlier Versions of the App</h3>
+    <p>This policy describes Wind Browser 1.9.4 and later. Some of the features described here are not available in earlier versions. In versions earlier than 1.9.4, search suggestions are provided by Google regardless of the search engine you select and are also requested in private tabs, private tabs share cookies with normal tabs, requests for website icons may include the full page address, and a device backup may also include browsing history and website data. We recommend keeping the App updated.</p>
 
     <h2>2. Permissions and Their Purpose</h2>
     <p>Wind Browser may use the following Android permissions to provide its features. The permissions requested and their behavior may depend on your Android version and device.</p>
@@ -96,9 +111,15 @@
         <ul>
             <li><strong>INTERNET:</strong> Required to access websites, retrieve online content, and communicate with supported online services.</li>
 
-            <li><strong>RECORD_AUDIO:</strong> Used only when you tap the microphone button to search by voice. Audio is processed by the speech recognition service available on your device, under that provider's privacy policy and settings. Wind Browser does not independently record or store voice recordings.</li>
+            <li><strong>RECORD_AUDIO and MODIFY_AUDIO_SETTINGS:</strong> Used in two cases. (1) When you tap the microphone button to search by voice: audio is processed by the speech recognition service available on your device, under that provider's privacy policy and settings. (2) When a website asks to use the microphone and you tap "Allow": the sound is sent to that website under its own privacy policy. Wind Browser does not independently record or store voice recordings.</li>
 
-            <li><strong>READ/WRITE EXTERNAL STORAGE:</strong> Legacy storage permissions used on supported Android versions, primarily Android 9 and earlier, to download or save files.</li>
+            <li><strong>ACCESS_FINE_LOCATION and ACCESS_COARSE_LOCATION:</strong> Used only when a website, such as a map or a delivery service, asks for your location and you tap "Allow". Android then asks for its own permission, and your location is provided to that website under its own privacy policy. Wind Browser does not use, store, or send your location to Bd ProTech.</li>
+
+            <li><strong>ACCESS_LOCAL_NETWORK (Android 17 and later):</strong> Requested only when you enter the address of a device in your own network, such as your router (for example, 192.168.1.1), so that its page can open. If you decline, other websites continue to work.</li>
+
+            <li><strong>ACCESS_NETWORK_STATE:</strong> Used to tell you when a page did not open because your device is offline.</li>
+
+            <li><strong>READ/WRITE EXTERNAL STORAGE:</strong> Legacy storage permissions used on Android 10 and earlier to download or save files.</li>
 
             <li><strong>FOREGROUND_SERVICE (Data Sync):</strong> Used by the background download manager to help downloads continue when the App is minimized, where supported by Android.</li>
 
@@ -110,11 +131,21 @@
         </ul>
     </div>
 
+    <p>When you allow a website to use your location or microphone in a normal tab, the App remembers your choice for that website only until the App is closed. In private tabs, the App asks every time.</p>
+
     <h2>3. Third-Party Services</h2>
     <p>Wind Browser uses or may interact with third-party services that have their own privacy policies and data handling practices.</p>
 
     <ul>
-        <li><strong>Google Search:</strong> Used when you select Google as your search provider to process search queries and provide search suggestions. Google's own privacy policy applies to its processing.</li>
+        <li><strong>Your Search Engine (Google, Bing, DuckDuckGo, Yahoo, or Yandex):</strong> Processes your searches and provides search suggestions, as described in Section 1. The privacy policy of the search engine you select applies to its processing.</li>
+
+        <li><strong>Google Website Icons:</strong> The App loads the small icons shown next to websites, for example in History and shortcuts, from Google. Only the name of the website is sent, not the full page address. Websites you open in private tabs are not sent, unless you save them as a shortcut.</li>
+
+        <li><strong>Google Translate:</strong> Used only when you choose "Translate page". The address of the page is then sent to Google, which opens the page and shows you a translated copy under its own privacy policy.</li>
+
+        <li><strong>EasyList (easylist.to):</strong> While ad, pop-up, or tracker blocking is on, the App downloads updated filter lists about once a week, or when you tap "Filter lists" in Settings. As with any download, the server can see your IP address. The websites you visit are not included in this request.</li>
+
+        <li><strong>Android System WebView:</strong> Web pages are displayed by this Android system component, which is provided by Google on most devices. It may check websites with Google Safe Browsing and, if you share usage and diagnostics data with Google in your device settings, it may send usage statistics and crash reports to Google.</li>
 
         <li><strong>Google AdMob (Google Mobile Ads SDK):</strong> Used to serve and measure advertisements that support the development of the App. The SDK may process technical, device, advertising, and diagnostic information as described in Section 4.</li>
 
