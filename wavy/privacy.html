@@ -18,10 +18,11 @@
 <body>
 
 <h1>Wavy — Privacy Policy</h1>
-<p class="muted">Last updated: 20 December 2026 · App: Wavy (<code>com.bd.protech.wavy</code>)</p>
+<p class="muted">Last updated: 26 December 2026 · App: Wavy (<code>com.bd.protech.wavy</code>)</p>
 
 <p>Wavy is an offline-first music player for Android. It plays the audio files that are already on your
-device. It has no user accounts and no crash-reporting service. It uses Google Analytics for Firebase to count, anonymously, how the app is used (see section 2 d). The free version shows
+device. It has no user accounts and no crash-reporting service. It uses Google Analytics for Firebase to
+measure how the app is used, without your name or any information about your music (see section 2 d). The free version shows
 advertising served by Google AdMob; Wavy Pro removes it. This page explains the small number of cases where the app
 uses the network (including advertising), and what stays on your device.</p>
 
@@ -30,18 +31,26 @@ uses the network (including advertising), and what stays on your device.</p>
   <li><b>Your music library</b> — the app reads your audio files through Android's media storage (permission to read
       audio). File names, tags and cover art are used only to show and play your music; they are never uploaded.</li>
   <li><b>Listening history and statistics, favorites, playlists, queue and settings</b> — stored locally in the app's
-      private storage. Uninstalling the app removes them.</li>
+      private storage. Uninstalling the app removes them from the device (see also &ldquo;Android backup&rdquo; below).</li>
+  <li><b>Android backup</b> &mdash; if backup is turned on in your Android settings, Android itself may save a copy of the
+      app's data (such as settings, playlists, favorites, listening history, artist pictures and custom cover art) in your
+      own Google account and restore it when you install Wavy again. Saved lyrics are not part of this copy. We have no
+      access to it. You can turn this backup off or delete it in your Android or Google account settings.</li>
   <li><b>Wavy Pro purchases (optional)</b> &mdash; if you buy Wavy Pro (a monthly or yearly subscription, or a one-time
       lifetime purchase), the payment is handled entirely by Google Play. The app only learns, from Google Play on your
       device, whether your Google account owns Wavy Pro; it does not receive your payment details or your name, and it
       keeps a small &ldquo;Pro is active&rdquo; marker on your device. You can manage or cancel a subscription in
       Google Play. Wavy Pro also removes ads (see section 3).</li>
-  <li><b>Backups you create (optional)</b> — Settings, Backup can save your listening statistics, favorites, playlists
-      and settings into a file. You choose where the file is saved (for example Documents). The app does not upload
-      it; keep it somewhere safe because it contains your listening history. Importing a backup replaces the data in
-      the app with the contents of the file.</li>
+  <li><b>Backups you create (optional)</b> — Settings, Backup can save your listening statistics, favorites, playlists,
+      settings, saved lyrics, artist pictures and custom cover art into a file. You choose what to include and where the
+      file is saved (for example Documents). The app does not upload it; keep it somewhere safe because it can contain
+      your listening history. Importing a backup replaces the statistics, favorites, playlists and settings you choose to
+      restore; lyrics and pictures are added to the ones already in the app.</li>
+  <li><b>Changes to your music files (optional)</b> &mdash; if you edit a song's tags, or choose to save lyrics or artist
+      pictures into your music files, the app writes them into the files on your device. Where Android requires it, the
+      system asks for your permission first. If you later share or copy those files, this information goes with them.</li>
   <li><b>Custom cover art, imported lyrics and lyrics you chose from an online search</b> — stored locally in the app's
-      private storage (excluded from cloud backup). You can remove saved lyrics at any time from the lyrics menu
+      private storage. You can remove saved lyrics at any time from the lyrics menu
       (&ldquo;Reset imported lyrics&rdquo;).</li>
 </ul>
 
@@ -56,27 +65,30 @@ a community-run lyrics database, over HTTPS. LRCLIB's server also receives your 
 no file names or paths, no account, advertising or device identifiers. The app never searches automatically or in the
 background. You can withdraw your permission at any time in the lyrics menu (&ldquo;Online lyrics search&rdquo;).
 The lyrics that come back are written by LRCLIB's contributors and may belong to their rights holders; they are
-shown inside the app with their source, are kept only on your device, are not uploaded, shared or exported by the
-app, and can be reported or removed (see section 6). Wavy does not host or distribute lyrics and is not affiliated
+shown inside the app with their source, are kept only on your device, are not uploaded by the app, leave
+its private storage only if you include them in a backup file or save them into your music files, and can be reported or removed (see section 6). Wavy does not host or distribute lyrics and is not affiliated
 with LRCLIB. LRCLIB handles data under its own terms; please see lrclib.net.</p>
 
 <p><b>c) Artist pictures (optional).</b> Only if you allow it (the Artists tab asks once; you can change it any time in
 Settings, Library Management), the app sends the <b>artist names</b> from your library to <b>Deezer</b>
 (<code>api.deezer.com</code>) over HTTPS to find a picture for each artist, and saves the pictures on your device.
 Deezer's server also receives your IP address. Nothing else is sent. If you decline, nothing is sent and the Artists
-tab shows a generic icon. Pictures are provided by Deezer and belong to their rights holders; the app only displays them.</p>
+tab shows a generic icon. Pictures are provided by Deezer and belong to their rights holders; the app
+displays them and, only if you choose it, saves them into your backup file or your music files.</p>
 
 <p><b>d) Usage statistics (Google Analytics for Firebase).</b> To understand which features are used and to
 improve the app, Wavy uses Google Analytics for Firebase. It automatically collects standard information such as an
-app instance identifier, your device model, Android and app version, language, approximate country (from your IP
+app instance identifier, your device&rsquo;s Android advertising ID, your device model, Android and app version, language, approximate country (from your IP
 address), app opens, session length, app updates, Wavy Pro purchases made through Google Play and, in the free
-version, ad impressions. Wavy also sends a few anonymous usage events, such as &ldquo;a song started&rdquo;,
+version, ad impressions and ad revenue. Wavy also sends a few simple usage events, such as &ldquo;a song started&rdquo;,
 &ldquo;playback speed changed&rdquo;, &ldquo;sleep timer started&rdquo;, &ldquo;lyrics opened&rdquo;,
-&ldquo;equalizer opened&rdquo; and &ldquo;Wavy Pro screen opened&rdquo;, and whether you use the free version or Wavy
+&ldquo;equalizer opened&rdquo;, &ldquo;Wavy Pro screen opened&rdquo;, &ldquo;a Now Playing look was chosen or its trial
+started&rdquo; and &ldquo;one of our other apps was tapped in Settings&rdquo;, and whether you use the free version or Wavy
 Pro. <b>Song titles, artists, file names, folders, playlists, lyrics and your listening history are never sent.</b>
 The data is sent over encrypted connections and processed by Google under its own terms (see
 <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>); we only see aggregated
-reports. Analytics data is kept by Google for the retention period set in Google Analytics (by default 2 months for
+reports. Our Firebase and Google AdMob accounts are linked, so Google makes these statistics available in AdMob and
+shows ad revenue in Analytics. Analytics data is kept by Google for the retention period set in Google Analytics (by default 2 months for
 detailed data). You can reset the identifiers used for advertising and analytics in your device&rsquo;s Android
 settings.</p>
 
@@ -85,17 +97,24 @@ selected song to that device over your local network, together with its title, a
 can show them. Google Cast services on your phone and on the Cast device handle the connection under Google&rsquo;s
 terms. Nothing is uploaded to us.</p>
 
+<p><b>f) Our other apps in Settings.</b> Settings shows a small list of other apps made by Bd ProTech. To keep their names
+and icons up to date, the app loads their public pages and icons from Google Play (<code>play.google.com</code> and
+<code>play-lh.googleusercontent.com</code>) over HTTPS when you open Settings, normally at most once every 3 days. Google
+receives your IP address, as with any web page. Nothing about you or your music is sent. The app also checks, only on your
+device, whether these apps are installed, so that it can show &ldquo;Open&rdquo; instead of &ldquo;Get&rdquo;; the
+list of installed apps is not sent anywhere. If you tap one of them, that tap is counted in the usage statistics above.</p>
+
 <h2>3. Advertising (free version only)</h2>
 <p>The free version of Wavy shows a small amount of advertising served by <b>Google AdMob</b> (the Google Mobile Ads
-SDK): one native ad at the bottom of Settings, and an occasional full-screen ad when you leave the Now Playing menu or
-the Theme screen. Full-screen ads are limited per session and per day and are never shown while music is playing, at app
-launch or when you close the app. <b>If you own Wavy Pro, the app does not show or request ads and does not show the ad
+SDK): one native ad at the bottom of Settings, and an occasional full-screen ad when you open Settings or
+leave the Now Playing settings or the Theme screen. There is always a pause of at least a few minutes between two
+full-screen ads, and they are never shown while music is playing, at app launch or when you close the app. <b>If you own Wavy Pro, the app does not show or request ads and does not show the ad
 consent message.</b></p>
 
 <p><b>What the ad SDK collects.</b> To deliver, measure and secure ads, the Google Mobile Ads SDK on your device
 automatically collects and sends to Google your <b>IP address</b> (which can indicate your approximate location), your
 device&rsquo;s <b>Android advertising ID</b> and <b>app set ID</b>, <b>interaction data</b> (such as app launches, taps and
-video views) and <b>diagnostic information</b> (such as app launch time, hang rate and energy usage). This data is sent
+video views) and <b>diagnostic information</b> (such as crash logs, app launch time, hang rate and energy usage). This data is sent
 over encrypted connections. Google uses it for advertising, analytics and fraud prevention under its own terms; see
 <a href="https://policies.google.com/privacy">Google&rsquo;s Privacy Policy</a> and
 <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use
@@ -120,7 +139,7 @@ requests, and we only receive aggregated ad reports from AdMob, not data about y
       with the screen off. <b>Wake lock</b> — to keep playback running while the screen is off.</li>
   <li><b>Internet</b> — only for the cases in sections 2 and 3.</li>
   <li><b>Advertising ID</b> (<code>com.google.android.gms.permission.AD_ID</code>) &mdash; lets the ad SDK in the free
-      version read your device&rsquo;s advertising ID (see section 3). You can reset or delete it in Android settings.</li>
+      version (see section 3) and Google Analytics for Firebase (see section 2 d) read your device&rsquo;s advertising ID. You can reset or delete it in Android settings.</li>
   <li><b>Modify system settings</b> — only if you choose &ldquo;Use as sound&rdquo; to set a song as a ringtone,
       notification or alarm sound.</li>
   <li><b>Folder access you grant</b> — if you pick a folder for <code>.lrc</code> lyrics files, the app reads lyrics
@@ -130,7 +149,8 @@ requests, and we only receive aggregated ad reports from AdMob, not data about y
 <h2>5. Data sharing, retention and children</h2>
 <p>We do not sell your personal data, and we do not operate a server that receives your data. The only third parties
 that receive data from the app are the services described in sections 2 and 3: LRCLIB and Deezer (only if you allow them), Google
-Analytics for Firebase (anonymous usage statistics), Google Cast (only if you cast) and, in the free version, Google
+Analytics for Firebase (usage statistics), Google Play (update check, and the names and icons of our other apps), Google
+Cast (only if you cast) and, in the free version, Google
 AdMob (advertising). Data described in section 1
 remains on your device until you delete it or uninstall the app; data collected by the ad SDK is held by Google under
 its own policy; analytics data is kept by Google as described in section 2 d. The app is not directed to children under 13 and does not knowingly collect personal information from
